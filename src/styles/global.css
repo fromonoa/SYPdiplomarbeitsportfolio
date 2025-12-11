@@ -1,5 +1,39 @@
 @import "tailwindcss";
 
+/* Light Mode */
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  @apply bg-white text-gray-900;
+}
+
+html.light .nav-link {
+  @apply text-gray-700 hover:text-[#7836cf];
+}
+
+html.light .bg-gray-900 {
+  @apply bg-gray-100;
+}
+
+html.light .bg-gray-950 {
+  @apply bg-white;
+}
+
+html.light .text-gray-400 {
+  @apply text-gray-600;
+}
+
+html.light .text-white {
+  @apply text-gray-900;
+}
+
+/* Dark Mode (default) */
+html.dark {
+  color-scheme: dark;
+}
+
 .primary {
   color: #7836cf;
 }

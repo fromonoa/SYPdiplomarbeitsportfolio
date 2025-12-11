@@ -57,9 +57,9 @@ export const projekte = [
   },
   {
     titel: "RotS",
-    beschreibung: "Repository 'RotS' — Projektcode und Assets.",
+    beschreibung: "Revenge of the Samurai — ein 2D Platformer entwickelt in Unreal Engine 5 als SYP-Projekt.",
     bild: "/github.png",
-    technologien: ["Game", "Assets"],
+    technologien: ["Game", "UE5"],
     demo: "#",
     quellcode: "https://github.com/Grim-Reaperr/RotS",
     kategorie: "fullstack",

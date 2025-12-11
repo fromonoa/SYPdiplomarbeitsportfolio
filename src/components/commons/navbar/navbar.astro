@@ -1,7 +1,6 @@
 ---
 import { FiMenu, FiX } from "react-icons/fi";
-import NotificationBell from "./notificationBell.jsx";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa6";
+import ThemeToggle from "./themeToggle.jsx";
 
 const links = [
   { name: "Startseite", href: "/" },
@@ -19,13 +18,12 @@ const links = [
   <nav
     class="fixed top-0 left-0 w-full z-50 bg-gray-950/20 backdrop-blur-md border-b border-white/10"
   >
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-center">
       <!-- Logo -->
-      <a href="/" class="flex items-center">
+      <a href="/" class="flex items-center absolute left-6">
         <h3
           class="text-[#69c7c7] text-3xl font-bold drop-shadow-[1.5px_1.5px_0_#7836cf]"
         >
-          LRC
         </h3>
       </a>
 
@@ -43,30 +41,18 @@ const links = [
             </li>
           ))
         }
-
-        <li class="flex items-center gap-3">
-          <NotificationBell client:visible />
-
-          <!-- Social links: bitte in `src/components/commons/navbar/navbar.astro` anpassen -->
-          <a href="#" aria-label="LinkedIn">
-            <FaLinkedinIn className="h-7 w-7 cursor-pointer hover:text-[#7836cf]" />
-          </a>
-
-          <a href="#" aria-label="GitHub">
-            <FaGithub className="h-7 w-7 cursor-pointer hover:text-[#7836cf]" />
-          </a>
-        </li>
       </ul>
 
-      <!-- Mobile right-side icons -->
-      <div class="flex md:hidden items-center gap-4 z-50">
-        <NotificationBell client:visible />
-        <label for="menu-toggle" class="cursor-pointer">
-          <FiMenu className="h-7 w-7 text-white peer-checked:hidden" />
-          <FiX className="h-7 w-7 text-white hidden peer-checked:block" />
-        </label>
+      <!-- Theme Toggle and Mobile Menu -->
+      <div class="flex items-center gap-3 absolute right-6">
+        <ThemeToggle client:visible />
+        <div class="flex md:hidden items-center gap-4 z-50">
+          <label for="menu-toggle" class="cursor-pointer">
+            <FiMenu className="h-7 w-7 text-white peer-checked:hidden" />
+            <FiX className="h-7 w-7 text-white hidden peer-checked:block" />
+          </label>
+        </div>
       </div>
-    </div>
   </nav>
 
   <!-- Overlay (mobile only) -->
