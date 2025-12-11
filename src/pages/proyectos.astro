@@ -1,0 +1,19 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/commons/hero/hero.astro";
+import "../styles/projects.css";
+---
+
+<Layout title="Weiterleitung" description="Diese Seite wurde verschoben">
+  <Hero titel="Weiterleitung" />
+  <div class="p-6 text-center">
+    <p>Diese Seite wurde auf Deutsch umgestellt. Du wirst weitergeleitet...</p>
+  </div>
+</Layout>
+
+<script is:inline>
+  if (typeof window !== "undefined") {
+    // Use replace to avoid leaving the legacy URL in history
+    window.location.replace("/projekte");
+  }
+</script>

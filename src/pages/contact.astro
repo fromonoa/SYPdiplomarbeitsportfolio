@@ -1,0 +1,65 @@
+---
+import Layout from "../layouts/Layout.astro";
+import CopyMail from "../components/links/copyMail.jsx";
+
+// Kontaktlinks: Florian Kontakt
+const links = [
+  { href: "mailto:florian.hafner@htl-saalfelden.at", label: "E-Mail" },
+];
+---
+
+---
+// Weiterleitung: alte englische Route /contact -> /kontakt
+---
+
+<script is:inline>
+  if (typeof window !== 'undefined') {
+    window.location.replace('/kontakt');
+  }
+</script>
+
+<Layout>
+  <section class="bg-gray-900 flex min-h-screen flex-col items-center justify-center px-6">
+    <div class="mb-2 mt-11">
+      <div class="mb-2 mt-11">
+        <div class="relative flex items-center justify-center">
+          <!-- Foto -->
+          <img src="/Foto.png" alt="Foto von Florian Hafner" class="border-primary h-32 w-32 rounded-full shadow-lg" />
+
+          <!-- Kreis-Text -->
+          <svg viewBox="0 0 200 200" class="animate-spin-slow absolute h-48 w-48">
+            <path id="circlePathText" d="M100,100 m-77,0 a77,77 0 1,1 154,0 a77,77 0 1,1 -154,0" fill="none"></path>
+            <text fill="#69c7c7" font-size="14" font-weight="bold">
+              <textPath href="#circlePathText" startOffset="0%">✦ Hallo! Ich bin offen für neue Möglichkeiten ✦</textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <CopyMail client:visible />
+
+    <!-- Kontakt-Links (platzhalter) -->
+    <div class="w-full max-w-xl space-y-4">
+      {
+        links.map((link) => (
+          <a href={link.href} class="block font-bold w-full rounded-lg bg-primary hover:bg-secondary drop-shadow-[2px_2px_0_#0debd8] px-6 py-3 text-center text-white transition ">
+            {link.label}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .animate-spin-slow {
+    animation: spin 25s linear infinite;
+  }
+
+  @keyframes spin {
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+</style>

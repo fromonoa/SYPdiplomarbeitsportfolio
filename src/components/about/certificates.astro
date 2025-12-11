@@ -1,0 +1,26 @@
+---
+// Certificates gallery component
+// Expects certificate images to be placed in `src/assets/img/` with paths
+// e.g. `src/assets/img/cert-cybersecurity.png`, `src/assets/img/cert-iot.png`.
+import cert1 from "../../assets/img/cert1.png";
+import cert2 from "../../assets/img/cert2.png";
+---
+<section class="mx-auto mt-12 max-w-6xl px-6">
+  <h3 class="text-2xl font-bold text-white">Zertifikate</h3>
+  <p class="mt-2 text-gray-300">Hier sind einige meiner abgeschlossenen Kurse / Zertifikate.</p>
+
+  <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- Example certificate card. Replace image paths with actual files. -->
+    <figure class="rounded-md bg-neutral-800 p-4 shadow-lg">
+      <img src={cert1.src} alt="Zertifikat 1" class="h-44 w-full object-contain" />
+      <figcaption class="mt-3 text-sm text-gray-300">Introduction to Cybersecurity — Cisco Networking Academy</figcaption>
+    </figure>
+
+    <figure class="rounded-md bg-neutral-800 p-4 shadow-lg">
+      <img src={cert2.src} alt="Zertifikat 2" class="h-44 w-full object-contain" />
+      <figcaption class="mt-3 text-sm text-gray-300">Introduction to IoT and Digital Transformation — Cisco Networking Academy</figcaption>
+    </figure>
+
+    <!-- Placeholder: add more certificate cards as needed -->
+  </div>
+</section>

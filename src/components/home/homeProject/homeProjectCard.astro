@@ -1,0 +1,52 @@
+---
+import { HiArrowRight } from "react-icons/hi";
+import { FaGithub } from "react-icons/fa";
+
+export interface Props {
+  titel: string;
+  bild: string;
+  technologien: string[];
+  demo: string;
+  quellcode: string;
+}
+
+const { titel, bild, technologien, demo, quellcode } = Astro.props;
+---
+
+<div
+  class="group flex w-full max-w-md mx-auto flex-col overflow-hidden rounded-xl bg-gray-900 border border-none transition-all hover:scale-[1.015] drop-shadow-[4px_4px_0_#7836cf]"
+>
+    <img
+      src={bild}
+      alt={`Projekt: ${titel}`}
+      class="h-52 p-3 w-full object-cover rounded-2xl"
+    />
+
+  <div class="flex flex-col grow p-3">
+    <h3 class="text-lg font-semibold mb-2 text-white">{titel}</h3>
+
+    <div class="flex flex-wrap gap-2 mb-4">
+      {
+        technologien.map((tech) => (
+          <span class="rounded-md bg-[#7836cf]/20 text-[#a27ed1] px-2 py-0.5 text-xs font-semibold">
+            {tech}
+          </span>
+        ))
+      }
+    </div>
+
+    <div class="mt-auto">
+      <a
+        href={quellcode}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="w-full text-center border border-[#7836cf] text-[#7836cf] py-1.5 rounded-md text-sm font-semibold hover:bg-[#7836cf] hover:text-gray-900 transition-colors flex items-center justify-center gap-2"
+        aria-label={`Quellcode von ${titel}`}
+        title={`Quellcode: ${titel}`}
+      >
+        <FaGithub className="text-sm" /> Quellcode
+      </a>
+      
+    </div>
+  </div>
+</div>
