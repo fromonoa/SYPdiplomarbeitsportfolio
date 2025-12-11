@@ -1,7 +1,4 @@
 ---
-import { HiArrowRight } from "react-icons/hi";
-import { FaGithub } from "react-icons/fa";
-
 export interface Props {
   titel: string;
   bild: string;
@@ -39,7 +36,7 @@ const { titel, bild, technologien, demo, quellcode } = Astro.props;
         aria-label={`Quellcode von ${titel}`}
         title={`Quellcode: ${titel}`}
       >
-        <FaGithub className="text-sm" /> Quellcode
+        GitHub - Quellcode
       </a>
       
     </div>

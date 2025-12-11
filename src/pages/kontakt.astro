@@ -9,38 +9,42 @@ const links = [
 ---
 
 <Layout>
-  <section class="bg-gray-900 flex min-h-screen flex-col items-center justify-center px-6">
-    <div class="mb-2 mt-11">
-      <div class="mb-2 mt-11">
-        <div class="relative flex items-center justify-center">
-          <!-- Foto -->
-          <img src="/Foto.png" alt="Foto von Florian Hafner" class="border-primary h-32 w-32 rounded-full shadow-lg" />
+  <section class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-900 to-gray-800 flex flex-col items-center justify-center px-6 py-20">
+    <!-- Foto & Kreis-Text Container -->
+    <div class="mb-16">
+      <div class="relative flex items-center justify-center">
+        <!-- Foto -->
+        <img src="/Foto.png" alt="Foto von Florian Hafner" class="border-primary h-40 w-40 rounded-full shadow-2xl z-10 object-cover" />
 
-          <!-- Kreis-Text -->
-          <svg viewBox="0 0 200 200" class="animate-spin-slow absolute h-48 w-48">
-            <path id="circlePathText" d="M100,100 m-77,0 a77,77 0 1,1 154,0 a77,77 0 1,1 -154,0" fill="none"></path>
-            <text fill="#69c7c7" font-size="14" font-weight="bold">
-              <textPath href="#circlePathText" startOffset="0%">✦ Hallo! Ich bin offen für neue Möglichkeiten ✦</textPath>
-            </text>
-          </svg>
-        </div>
+        <!-- Kreis-Text -->
+        <svg viewBox="0 0 200 200" class="animate-spin-slow absolute h-56 w-56">
+          <path id="circlePathText" d="M100,100 m-77,0 a77,77 0 1,1 154,0 a77,77 0 1,1 -154,0" fill="none"></path>
+          <text fill="#69c7c7" font-size="14" font-weight="bold">
+            <textPath href="#circlePathText" startOffset="0%">✦ Hallo! Ich bin offen für neue Möglichkeiten ✦</textPath>
+          </text>
+        </svg>
       </div>
     </div>
 
+    <!-- Willkommens-Text -->
+    <div class="text-center mb-12 max-w-2xl">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Lass uns in Kontakt treten</h1>
+      <p class="text-gray-300 text-lg">Ich freue mich auf deine Nachricht. Kontaktiere mich gerne direkt per E-Mail.</p>
+    </div>
+
+    <!-- CopyMail Component -->
     <CopyMail client:visible />
 
-    <!-- Kontakt-Links (platzhalter) -->
-    <div class="w-full max-w-xl space-y-4">
+    <!-- Kontakt-Buttons -->
+    <div class="w-full max-w-md space-y-3 mb-12">
       {
         links.map((link) => (
-          <a href={link.href} class="block font-bold w-full rounded-lg bg-primary hover:bg-secondary drop-shadow-[2px_2px_0_#0debd8] px-6 py-3 text-center text-white transition ">
+          <a href={link.href} class="block font-bold w-full rounded-lg bg-primary hover:bg-secondary drop-shadow-[2px_2px_0_#0debd8] px-8 py-4 text-center text-white transition transform hover:scale-105 duration-200">
             {link.label}
           </a>
         ))
       }
     </div>
-  </section>
-</Layout>
 
 <style>
   .animate-spin-slow {

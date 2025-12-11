@@ -1,23 +1,27 @@
-# 🌌 Personal Portfolio – Lautaro 
+# Florian Hafner — Portfolio (Astro)
+
+Dieses Repository enthält die persönliche Portfolio-Website von Florian Hafner, gebaut mit Astro und einzelnen React-Komponenten.
+
+Kurz: statische Seite (Astro) • Tailwind CSS • kleine React-Komponenten für interaktive Teile
 
 ---
 
-## 🚀 Hauptmerkmale
+## Features
 
-- ⚡️ Erstellt mit **Java** und **React**
-- 🎨 **Responsives Design**
-- 🧠 **Dynamischer Projektfilter**
-- 💬 Anpassbare Abschnitte: *Über mich*, *Projekte*, *Erfahrung*, *Kontakt*
+- Statische Seiten mit Astro
+- Wiederverwendbare React-/JSX-Komponenten
+- Projektfilter (Kategorie-Filter)
+- Dark / Light Theme mit persistierendem Toggle
+- Zertifikate und Lebenslauf zum direkten Download
 
 ---
 
-## 🧩 Tecnologías utilizadas
+## Verwendete Technologien
 
-- Java
-- C
-- [TypeScript / JavaScript]  
-- [React (en componentes selectivos)]  
-- [Vite](https://vitejs.dev/)  
+- Astro
+- React (für einzelne UI-Komponenten)
+- Tailwind CSS
+- Vite (Build- & Dev-Server)
 
 ---
 
