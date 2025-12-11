@@ -109,3 +109,34 @@ html.dark {
 .text-shadow {
   text-shadow: 2px 2px 0 #6d0deb;
 }
+
+/* Light mode utility classes */
+html.light .light\:from-white {
+  @apply from-white;
+}
+
+html.light .light\:via-gray-50 {
+  @apply via-gray-50;
+}
+
+html.light .light\:to-gray-100 {
+  @apply to-gray-100;
+}
+
+html.light .light\:text-gray-900 {
+  @apply text-gray-900;
+}
+
+html.light .light\:text-gray-700 {
+  @apply text-gray-700;
+}
+
+/* Always white headings — do not override in light mode */
+html.light .light\:text-white {
+  color: white;
+}
+
+html.dark .dark\:text-white {
+  @apply text-white;
+}
+

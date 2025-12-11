@@ -9,7 +9,7 @@ const links = [
 ---
 
 <Layout>
-  <section class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-900 to-gray-800 flex flex-col items-center justify-center px-6 py-20">
+  <section class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-900 to-gray-800 dark:from-gray-900 dark:via-gray-900 dark:to-gray-800 light:from-white light:via-gray-50 light:to-gray-100 flex flex-col items-center justify-center px-6 py-20 transition-colors duration-300">
     <!-- Foto & Kreis-Text Container -->
     <div class="mb-16">
       <div class="relative flex items-center justify-center">
@@ -28,8 +28,8 @@ const links = [
 
     <!-- Willkommens-Text -->
     <div class="text-center mb-12 max-w-2xl">
-      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Lass uns in Kontakt treten</h1>
-      <p class="text-gray-300 text-lg">Ich freue mich auf deine Nachricht. Kontaktiere mich gerne direkt per E-Mail.</p>
+      <h1 class="text-4xl md:text-5xl font-bold text-white dark:text-white light:text-gray-900 mb-4">Lass uns in Kontakt treten</h1>
+      <p class="text-gray-300 dark:text-gray-300 light:text-gray-700 text-lg">Ich freue mich auf deine Nachricht. Kontaktiere mich gerne direkt per E-Mail.</p>
     </div>
 
     <!-- CopyMail Component -->
@@ -39,7 +39,7 @@ const links = [
     <div class="w-full max-w-md space-y-3 mb-12">
       {
         links.map((link) => (
-          <a href={link.href} class="block font-bold w-full rounded-lg bg-primary hover:bg-secondary drop-shadow-[2px_2px_0_#0debd8] px-8 py-4 text-center text-white transition transform hover:scale-105 duration-200">
+          <a href={link.href} class="block font-bold w-full rounded-lg bg-primary hover:bg-secondary dark:text-white light:text-gray-900 drop-shadow-[2px_2px_0_#0debd8] px-8 py-4 text-center transition transform hover:scale-105 duration-200">
             {link.label}
           </a>
         ))
